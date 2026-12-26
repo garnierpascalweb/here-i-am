@@ -6,9 +6,10 @@ import { ShowService } from "../services/show.service";
 import { ShowServiceResponse } from "../services/show.service.response";
 
 @Component({
-  selector: "app-show",
-  templateUrl: "./show.component.html",
-  styleUrls: ["./show.component.scss"],
+    selector: "app-show",
+    templateUrl: "./show.component.html",
+    styleUrls: ["./show.component.scss"],
+    standalone: false
 })
 export class ShowComponent implements OnInit, OnDestroy {
   response: ShowServiceResponse;

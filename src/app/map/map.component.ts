@@ -5,9 +5,10 @@ import { environment } from "src/environments/environment";
 import { CustomDatePipe } from "../pipe/customdatepipe";
 
 @Component({
-  selector: "app-map",
-  templateUrl: "./map.component.html",
-  styleUrls: ["./map.component.scss"],
+    selector: "app-map",
+    templateUrl: "./map.component.html",
+    styleUrls: ["./map.component.scss"],
+    standalone: false
 })
 
 /**

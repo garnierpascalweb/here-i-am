@@ -4,9 +4,10 @@ import { MarkService } from "../services/mark.service";
 import { MarkServiceResponse } from "../services/mark.service.response";
 
 @Component({
-  selector: "app-mark",
-  templateUrl: "./mark.component.html",
-  styleUrls: ["./mark.component.scss"],
+    selector: "app-mark",
+    templateUrl: "./mark.component.html",
+    styleUrls: ["./mark.component.scss"],
+    standalone: false
 })
 export class MarkComponent implements OnInit, OnDestroy {
   response: MarkServiceResponse;

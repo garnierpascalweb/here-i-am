@@ -3,9 +3,10 @@ import { FlagService } from "../services/flag.service";
 import { WeatherService } from "../services/weather.service";
 
 @Component({
-  selector: "app-point-list",
-  templateUrl: "./point-list.component.html",
-  styleUrls: ["./point-list.component.scss"],
+    selector: "app-point-list",
+    templateUrl: "./point-list.component.html",
+    styleUrls: ["./point-list.component.scss"],
+    standalone: false
 })
 
 /**

@@ -4,9 +4,10 @@ import { ConfigService } from "../services/config.service";
 import { ConfigServiceResponse } from "../services/config.service.response";
 
 @Component({
-  selector: "app-config",
-  templateUrl: "./config.component.html",
-  styleUrls: ["./config.component.scss"],
+    selector: "app-config",
+    templateUrl: "./config.component.html",
+    styleUrls: ["./config.component.scss"],
+    standalone: false
 })
 export class ConfigComponent implements OnInit, OnDestroy {
   response: ConfigServiceResponse;
