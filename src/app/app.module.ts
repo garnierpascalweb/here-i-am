@@ -1,4 +1,4 @@
-import { HttpClientModule } from "@angular/common/http";
+import { provideHttpClient, withInterceptorsFromDi } from "@angular/common/http";
 import { NgModule } from "@angular/core";
 import { BrowserModule } from "@angular/platform-browser";
 
@@ -13,17 +13,13 @@ import { MarkService } from "./services/mark.service";
 import { ShowService } from "./services/show.service";
 import { ShowComponent } from "./show/show.component";
 
-@NgModule({
-  declarations: [
-    AppComponent,
-    ShowComponent,
-    MarkComponent,
-    MapComponent,
-    PointListComponent,
-    ConfigComponent,
-  ],
-  imports: [AppRoutingModule, BrowserModule, HttpClientModule, FormsModule],
-  providers: [ShowService, MarkService],
-  bootstrap: [AppComponent],
-})
+@NgModule({ declarations: [
+        AppComponent,
+        ShowComponent,
+        MarkComponent,
+        MapComponent,
+        PointListComponent,
+        ConfigComponent,
+    ],
+    bootstrap: [AppComponent], imports: [AppRoutingModule, BrowserModule, FormsModule], providers: [ShowService, MarkService, provideHttpClient(withInterceptorsFromDi())] })
 export class AppModule {}
