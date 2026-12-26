@@ -1,5 +1,6 @@
 import { Component } from "@angular/core";
 import packageJson from "../../package.json";
+import { VERSION } from '@angular/core';
 
 @Component({
     selector: "app-root",
@@ -10,4 +11,5 @@ import packageJson from "../../package.json";
 export class AppComponent {
   title = "here-i-am";
   version: string = packageJson.version;
+  angularVersion = VERSION.full;
 }
