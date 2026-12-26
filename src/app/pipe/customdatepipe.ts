@@ -12,6 +12,8 @@ import { Pipe, PipeTransform } from "@angular/core";
  */
 export class CustomDatePipe extends DatePipe implements PipeTransform {
   override transform(value: any, args?: any): any {
-    return super.transform(value * 1000, "dd/MM/YYYY HH:mm");
+    // Angular21 NG02100: InvalidPipeArgument: 'NG02300: Suspicious use of week-based year "Y" in date pattern "dd/MM/YYYY HH:mm". Did you mean to use calendar year "y" instead?
+    // return super.transform(value * 1000, "dd/MM/YYYY HH:mm");
+    return super.transform(value * 1000, "dd/MM/yyyy HH:mm");
   }
 }
