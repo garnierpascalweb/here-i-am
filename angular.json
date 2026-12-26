@@ -101,10 +101,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "here-i-am:build:production"
+              "buildTarget": "here-i-am:build:production"
             },
             "development": {
-              "browserTarget": "here-i-am:build:development"
+              "buildTarget": "here-i-am:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -112,7 +112,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "here-i-am:build"
+            "buildTarget": "here-i-am:build"
           }
         },
         "test": {
